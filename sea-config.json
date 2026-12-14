@@ -1,0 +1,17 @@
+{
+  "main": "cleaner.cjs",
+  "output": "Strenthphone-Cleaner-Minecraft-x64.exe",
+  "useVfs": true,
+  "assets": {
+    "src/cleanup.cjs": "src/cleanup.cjs",
+    "src/minecraft-layout.cjs": "src/minecraft-layout.cjs",
+    "src/minecraft-scanner.cjs": "src/minecraft-scanner.cjs",
+    "src/mod-archive.cjs": "src/mod-archive.cjs",
+    "src/options.cjs": "src/options.cjs",
+    "src/scan-report.cjs": "src/scan-report.cjs",
+    "src/scope.cjs": "src/scope.cjs",
+    "src/terminal.cjs": "src/terminal.cjs"
+  },
+  "disableExperimentalSEAWarning": true,
+  "execArgvExtension": "none"
+}
